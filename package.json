@@ -1,0 +1,24 @@
+{
+  "name": "smart-reuse-artemis-starter",
+  "version": "1.0.0",
+  "description": "Smart Reuse Artemis - Node.js + Supabase starter pack",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "latest",
+    "cors": "latest",
+    "dotenv": "latest",
+    "express": "latest",
+    "multer": "latest",
+    "xlsx": "latest"
+  },
+  "devDependencies": {
+    "nodemon": "latest"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
