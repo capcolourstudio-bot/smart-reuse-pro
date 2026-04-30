@@ -14,7 +14,7 @@ app.get('/api/health', (req, res) => {
   res.json({ ok: true, app: 'Smart Reuse Pro', version: 'V34 Enterprise Auto Loop Ready' });
 });
 
-app.get('*', (req, res) => {
+app.get((req, res) => {
   res.sendFile(path.join(__dirname, '..', 'public', 'index.html'));
 });
 
