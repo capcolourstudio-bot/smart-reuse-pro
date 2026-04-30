@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: smart-reuse-artemis
+    name: smart-reuse-pro
     env: node
     plan: free
     buildCommand: npm install
@@ -10,7 +10,3 @@ services:
         value: 20
       - key: PORT
         value: 10000
-      - key: SUPABASE_URL
-        sync: false
-      - key: SUPABASE_SERVICE_ROLE_KEY
-        sync: false
